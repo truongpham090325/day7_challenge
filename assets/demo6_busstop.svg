@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B3D32"/>
+      <stop offset="45%" stop-color="#136F5B"/>
+      <stop offset="100%" stop-color="#D8F3EC"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1C2E2B"/>
+      <stop offset="100%" stop-color="#0E1A18"/>
+    </linearGradient>
+    <linearGradient id="gsmGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00E5B0"/>
+      <stop offset="55%" stop-color="#00B894"/>
+      <stop offset="100%" stop-color="#007A59"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#A8F0DF" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Sky & City Silhouette -->
+  <rect width="600" height="800" fill="url(#sky)"/>
+  <circle cx="485" cy="145" r="72" fill="#FFF7D6" opacity="0.22"/>
+  <circle cx="485" cy="145" r="42" fill="#FFF7D6" opacity="0.35"/>
+
+  <!-- Subtle Urban Skyline -->
+  <g fill="#0A332A" opacity="0.45">
+    <rect x="20" y="250" width="68" height="230" rx="4"/>
+    <rect x="102" y="210" width="84" height="270" rx="4"/>
+    <rect x="200" y="270" width="62" height="210" rx="4"/>
+    <rect x="380" y="225" width="90" height="255" rx="4"/>
+    <rect x="485" y="260" width="88" height="220" rx="4"/>
+  </g>
+
+  <!-- Green Urban Trees -->
+  <g opacity="0.82">
+    <circle cx="85" cy="435" r="56" fill="#0F6B50"/>
+    <circle cx="135" cy="450" r="44" fill="#148565"/>
+    <circle cx="520" cy="435" r="58" fill="#0F6B50"/>
+    <circle cx="465" cy="452" r="42" fill="#148565"/>
+  </g>
+
+  <!-- Sidewalk & Road -->
+  <rect x="0" y="480" width="600" height="75" fill="#DCEAE6"/>
+  <rect x="0" y="545" width="600" height="12" fill="#B5CEC7"/>
+  <rect x="0" y="555" width="600" height="245" fill="url(#road)"/>
+  <!-- Dashed Road Markings -->
+  <g fill="#00E5B0" opacity="0.45">
+    <rect x="35" y="695" width="75" height="7" rx="3.5"/>
+    <rect x="165" y="695" width="75" height="7" rx="3.5"/>
+    <rect x="295" y="695" width="75" height="7" rx="3.5"/>
+    <rect x="425" y="695" width="75" height="7" rx="3.5"/>
+  </g>
+
+  <!-- Modern Bus Stop Shelter (Left) -->
+  <g transform="translate(36, 330)">
+    <!-- Roof -->
+    <rect x="0" y="0" width="235" height="16" rx="6" fill="#0A2922"/>
+    <rect x="8" y="14" width="219" height="4" fill="#00E5B0"/>
+    <!-- Pillars -->
+    <rect x="16" y="16" width="10" height="165" fill="#173D35"/>
+    <rect x="208" y="16" width="10" height="165" fill="#173D35"/>
+    <!-- Glass Back Panel -->
+    <rect x="26" y="20" width="182" height="135" rx="6" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2"/>
+    <!-- Bus Sign Pole -->
+    <rect x="242" y="18" width="6" height="164" fill="#0F2E27"/>
+    <rect x="225" y="24" width="40" height="40" rx="10" fill="#00B894" stroke="#FFFFFF" stroke-width="2.5"/>
+    <!-- Simple Bus Icon on Sign -->
+    <rect x="234" y="34" width="22" height="16" rx="3" fill="#FFFFFF"/>
+    <rect x="237" y="37" width="16" height="7" rx="1.5" fill="#0A2922"/>
+    <circle cx="238" cy="52" r="2.2" fill="#0A2922"/>
+    <circle cx="252" cy="52" r="2.2" fill="#0A2922"/>
+    <!-- Bench -->
+    <rect x="46" y="136" width="140" height="10" rx="4" fill="#0F2E27"/>
+    <rect x="58" y="146" width="8" height="34" fill="#173D35"/>
+    <rect x="166" y="146" width="8" height="34" fill="#173D35"/>
+  </g>
+
+  <!-- Connection Flow Glow Arrow from Bus Stop to Xanh SM -->
+  <path d="M 275 470 Q 335 435 395 475" fill="none" stroke="#00E5B0" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/>
+  <polygon points="392,464 408,479 387,484" fill="#00E5B0"/>
+
+  <!-- Sleek Emerald-Teal Electric Sedan (Xanh SM Car) -->
+  <g transform="translate(278, 498)">
+    <!-- Shadow -->
+    <ellipse cx="145" cy="96" rx="135" ry="15" fill="#04120F" opacity="0.55"/>
+    <!-- Car Body -->
+    <path d="M22,68 L42,36 C54,18 76,12 108,12 L182,12 C214,12 238,24 252,44 L276,54 C286,58 290,66 288,78 L284,88 L14,88 L12,78 C12,73 16,70 22,68 Z" fill="url(#gsmGreen)"/>
+    <!-- Windows -->
+    <path d="M62,40 L78,21 L142,21 L142,40 Z" fill="#08241E" opacity="0.88"/>
+    <path d="M150,21 L188,21 C206,21 222,28 232,40 L150,40 Z" fill="#08241E" opacity="0.88"/>
+    <!-- Headlight & Tail -->
+    <rect x="266" y="59" width="18" height="7" rx="3.5" fill="#FFF8D1"/>
+    <rect x="15" y="61" width="14" height="6" rx="3" fill="#FF6B2B"/>
+    <!-- Wheels -->
+    <circle cx="72" cy="86" r="22" fill="#0B1917" stroke="#DCEAE6" stroke-width="4"/>
+    <circle cx="72" cy="86" r="9" fill="#00E5B0"/>
+    <circle cx="222" cy="86" r="22" fill="#0B1917" stroke="#DCEAE6" stroke-width="4"/>
+    <circle cx="222" cy="86" r="9" fill="#00E5B0"/>
+  </g>
+
+  <!-- Sleek Emerald-Teal Electric Motorbike (Xanh SM Bike) in Foreground -->
+  <g transform="translate(74, 560)">
+    <!-- Shadow -->
+    <ellipse cx="98" cy="98" rx="92" ry="12" fill="#04120F" opacity="0.6"/>
+    <!-- Wheels -->
+    <circle cx="44" cy="82" r="22" fill="#0B1917" stroke="#DCEAE6" stroke-width="4"/>
+    <circle cx="44" cy="82" r="8" fill="#00E5B0"/>
+    <circle cx="152" cy="82" r="22" fill="#0B1917" stroke="#DCEAE6" stroke-width="4"/>
+    <circle cx="152" cy="82" r="8" fill="#00E5B0"/>
+    <!-- Scooter Body -->
+    <path d="M32,68 C40,48 64,44 96,46 L124,52 L134,20 L146,20 L142,58 L162,74 L132,78 L60,78 Z" fill="url(#gsmGreen)"/>
+    <!-- Seat -->
+    <path d="M52,44 L106,44 C112,44 114,50 108,52 L50,52 C46,52 46,44 52,44 Z" fill="#0B221D"/>
+    <!-- Handlebar & Headlight -->
+    <rect x="128" y="16" width="22" height="6" rx="3" fill="#0B221D"/>
+    <circle cx="149" cy="34" r="6" fill="#FFF8D1"/>
+  </g>
+</svg>
