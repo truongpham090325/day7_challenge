@@ -296,11 +296,9 @@
   };
 
   let activeDemoKey = 'uni';
-  let activeDemoLang = 'vi';
   let videoTimer = null;
 
   const demoTabs = document.querySelectorAll('.demo-tab');
-  const demoLangBtns = document.querySelectorAll('[data-demo-lang]');
   const demoPosterImg = document.getElementById('demoPosterImg');
   const demoPosterTop = document.getElementById('demoPosterTop');
   const demoPosterTitle = document.getElementById('demoPosterTitle');
@@ -320,16 +318,15 @@
   const demoDeliverables = document.getElementById('demoDeliverables');
   const demoScenesList = document.getElementById('demoScenesList');
 
-  function getLocalizedDemo(d, lang) {
-    if (lang === 'en') return d.en;
-    if (lang === 'bi') {
+  function getLocalizedDemo(key, d) {
+    if (key === 'airport') {
       return {
-        posterTop: `${d.vi.posterTop} / ${d.en.posterTop.replace('XANH SM • ', '')}`,
+        posterTop: 'XANH SM • SÂN BAY / AIRPORT WELCOME',
         posterTitle: `${d.vi.posterTitle}`,
         posterSub: `${d.en.posterTitle} — ${d.vi.posterSub}`,
         scenes: d.vi.scenes.map((s, i) => ({
           time: s.time,
-          text: `${s.text} (${d.en.scenes[i].text})`
+          text: `${s.text} / ${d.en.scenes[i].text}`
         }))
       };
     }
@@ -349,10 +346,9 @@
     activeDemoKey = key;
     const d = demos[key];
     if (!d) return;
-    const loc = getLocalizedDemo(d, activeDemoLang);
+    const loc = getLocalizedDemo(key, d);
 
     demoTabs.forEach((t) => t.classList.toggle('active', t.dataset.demo === key));
-    demoLangBtns.forEach((b) => b.classList.toggle('active', b.dataset.demoLang === activeDemoLang));
 
     demoPosterImg.src = d.img;
     demoPosterTop.textContent = loc.posterTop;
@@ -364,7 +360,7 @@
     demoVideoBar.style.width = '0%';
     demoVideoScene.textContent = loc.scenes[0].time;
     demoVideoText.textContent = loc.scenes[0].text;
-    playDemoBtn.textContent = activeDemoLang === 'en' ? '▶ Play 15s Ad' : '▶ Chạy thử Video 15s';
+    playDemoBtn.textContent = '▶ Chạy thử Video 15s';
 
     demoTag.textContent = d.tag;
     demoTag.style.color = d.badgeColor;
@@ -379,11 +375,11 @@
 
   function playVideoSimulation() {
     stopVideoSimulation();
-    const loc = getLocalizedDemo(demos[activeDemoKey], activeDemoLang);
+    const loc = getLocalizedDemo(activeDemoKey, demos[activeDemoKey]);
     let step = 0;
     const totalTicks = 30;
     demoVideoWrap.classList.add('playing');
-    playDemoBtn.textContent = activeDemoLang === 'en' ? '↻ Playing...' : '↻ Đang phát...';
+    playDemoBtn.textContent = '↻ Đang phát...';
 
     videoTimer = setInterval(() => {
       step += 1;
@@ -403,19 +399,12 @@
 
       if (step >= totalTicks) {
         stopVideoSimulation();
-        playDemoBtn.textContent = activeDemoLang === 'en' ? '↻ Replay 15s' : '↻ Xem lại 15s';
+        playDemoBtn.textContent = '↻ Xem lại 15s';
       }
     }, 250);
   }
 
-  demoTabs.forEach((t) => t.addEventListener('click', () => {
-    if (t.dataset.demo === 'airport') activeDemoLang = 'bi';
-    renderDemo(t.dataset.demo);
-  }));
-  demoLangBtns.forEach((b) => b.addEventListener('click', () => {
-    activeDemoLang = b.dataset.demoLang;
-    renderDemo(activeDemoKey);
-  }));
+  demoTabs.forEach((t) => t.addEventListener('click', () => renderDemo(t.dataset.demo)));
   playDemoBtn.addEventListener('click', playVideoSimulation);
   renderDemo('uni');
 
