@@ -35,7 +35,7 @@ GSM phục vụ nhu cầu di chuyển thuần điện với hai dòng phương t
 
 ### 2.2. Thứ tự ưu tiên cơ hội tạo tác động lớn nhất
 1. **Ưu tiên #1 — Nhu cầu đi lại hằng ngày (Đại học, Văn phòng, Bến xe):** Diễn ra mỗi ngày cho cả xe máy điện và ô tô điện, tạo tần suất sử dụng Vita Dream đều đặn hằng tuần.
-2. **Ưu tiên #2 — Sự kiện, Xu hướng & Kéo khách cũ quay lại:** Nơi cách làm cũ mất 1–2 tuần dễ lỡ nhịp, còn Vita Dream hoàn thành trong 24–48 giờ — chứng minh rõ ưu thế tốc độ.
+2. **Ưu tiên #2 — Sự kiện, Xu hướng & Kéo khách cũ quay lại:** Nơi cách làm cũ thường mất nhiều ngày dễ lỡ nhịp, còn Vita Dream giúp tạo nhanh bộ mẫu ngay trong ngày — chứng minh rõ ưu thế tốc độ.
 3. **Giai đoạn mở rộng — Sân bay & Bản địa hóa đa thị trường:** Nhân rộng bộ mẫu chuẩn sang sân bay đa ngôn ngữ và các thị trường quốc tế (Indonesia, Philippines, Ấn Độ).
 
 ---
